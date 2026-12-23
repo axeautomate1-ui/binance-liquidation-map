@@ -2,7 +2,7 @@
 
 **Where would the next Binance futures liquidations be?** An estimated liquidation map in your terminal: longs below the price, shorts above. One Python file, standard library only, no API key.
 
-Live charts, updated every 10 minutes: **[perpguard.com/binance-liquidation-map](https://perpguard.com/binance-liquidation-map)** ([BTC](https://perpguard.com/binance-liquidation-map/BTCUSDT) · [ETH](https://perpguard.com/binance-liquidation-map/ETHUSDT) · [SOL](https://perpguard.com/binance-liquidation-map/SOLUSDT) and the 100 most traded contracts).
+Live charts, updated every 10 minutes: **[perpguard.com/binance-liquidation-map](https://perpguard.com/binance-liquidation-map)** ([BTC](https://perpguard.com/binance-liquidation-map/BTCUSDT) · [ETH](https://perpguard.com/binance-liquidation-map/ETHUSDT) · [SOL](https://perpguard.com/binance-liquidation-map/SOLUSDT) and every other contract).
 
 ```
 $ python liqmap.py BTCUSDT
